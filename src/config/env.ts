@@ -9,7 +9,7 @@ const schema = z.object({
   POSTGRES_PASSWORD: z.string().default('postgres'),
   POSTGRES_HOST: z.string().default('localhost'),
   DATABASE_URL: z.string().url(),
-  JWT_SECRET: z.string(),
+  JWT_SECRET: z.string().min(32),
   JWT_EXPIRES_IN: z.coerce.number().default(86400),
 });
 
