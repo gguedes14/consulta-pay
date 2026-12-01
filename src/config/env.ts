@@ -9,6 +9,8 @@ const schema = z.object({
   POSTGRES_PASSWORD: z.string().default('postgres'),
   POSTGRES_HOST: z.string().default('localhost'),
   DATABASE_URL: z.string().url(),
+  JWT_SECRET: z.string(),
+  JWT_EXPIRES_IN: z.coerce.number().default(86400),
 });
 
 export const env = schema.parse(process.env);
