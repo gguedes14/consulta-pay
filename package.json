@@ -9,6 +9,9 @@
     "coverage": "open coverage/lcov-report/index.html",
     "dev": "nodemon --watch 'src/' --exec 'ts-node src/index.ts' -e ts"
   },
+  "prisma": {
+    "seed": "tsx prisma/seed/seed.ts"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gguedes14/consulta-pay.git"
@@ -61,6 +64,7 @@
     "ts-jest": "^29.4.6",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.4.5"
   }
 }
